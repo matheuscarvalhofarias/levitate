@@ -2,6 +2,10 @@
 
 Landing page/e-commerce estático da Levitate (cosméticos), feito com HTML, CSS e JavaScript puros.
 
+**Demo:** https://matheuscarvalhofarias.github.io/levitate/
+
+![Levitate](docs/screenshot.png)
+
 ## Estrutura
 
 - `index.html` e páginas de produto/manual na raiz
